@@ -1,0 +1,20 @@
+[
+  {
+    "username": "admin",
+    "pin": "0000",
+    "balance": 0.0,
+    "role": "admin"
+  },
+  {
+    "username": "რამო",
+    "pin": "1234",
+    "balance": 20.0,
+    "role": "client"
+  },
+  {
+    "username": "გიო",
+    "pin": "1234",
+    "balance": 700.0,
+    "role": "vip"
+  }
+]
